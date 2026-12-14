@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Game specific
+logs/
+*.log
+tcg_save.json
+tcg_save.json.bak
+tcg_save.json.tmp
+user_settings.json
+
+# Assets that might be user-generated
+saves/
+screenshots/
+temp/
+
+# Build artifacts
+*.exe
+*.app
+*.dmg
+*.spec
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Misc
+*.bak
+*.tmp
+*.swp
+.cache/

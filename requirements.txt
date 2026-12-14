@@ -1,0 +1,2 @@
+ursina>=7,<9
+pillow>=10.0
